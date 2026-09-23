@@ -24,9 +24,9 @@ Send a message like *"kal subah 8 baje gym ka yaad dila dena"* and it just works
 
 | Metric | Number |
 |--------|--------|
-| Reminders Sent | 995+ |
-| Paying Customers | 3 |
-| Revenue | ₹297/month |
+| Reminders Sent | 1500+ |
+| Paying Customers | 12 |
+| Revenue | ₹1188/month |
 | Team Size | 1 (me) |
 
 ---
