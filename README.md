@@ -10,8 +10,8 @@ Electrical Engineering @ SGSITS Indore
 <a href="https://remindmeindia.site"><img src="https://img.shields.io/badge/🌐_RemindMe_India-Live-25D366?style=for-the-badge" alt="Website"/></a>
 <a href="https://wa.me/916269915175?text=Hi"><img src="https://img.shields.io/badge/WhatsApp-Try_It-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
 <a href="https://linkedin.com/in/ayushmalviya1806"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://instagram.com/MrAyushFiles"><img src="https://img.shields.io/badge/Instagram-MrAyushFiles-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
-<a href="https://youtube.com/@MrAyushFiles"><img src="https://img.shields.io/badge/YouTube-MrAyushFiles-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
+
+
 </p>
 
 ---
